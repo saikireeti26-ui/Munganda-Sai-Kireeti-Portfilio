@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Munganda Sai Kireeti | Portfolio</title>
+    <meta name="description" content="Portfolio of Munganda Sai Kireeti - Full Stack Developer and AI Enthusiast.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Liquid Background Blobs -->
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Sticky Navbar -->
+    <nav class="glass-nav">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">MSK</a>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#experience">Experience</a>
+                <a href="#education">Education</a>
+                <a href="#certificates">Certificates</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="nav-controls">
+                <button id="theme-toggle" class="glass-btn fab-nav" aria-label="Toggle Theme">
+                    <span class="theme-icon">🌙</span>
+                </button>
+                <div class="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="glass-card hero-content scroll-reveal">
+                <h1 class="hero-name">MUNGANDA SAI KIREETI</h1>
+                <h2 class="hero-title">Full Stack Developer | B.Tech CSE Student</h2>
+                <p class="hero-tagline">Building AI-driven, scalable web applications with clean, modern UI.</p>
+                <p class="hero-location">📍 Hyderabad, India</p>
+                <div class="hero-btns">
+                    <a href="https://drive.google.com/file/d/1bTnLz2wx0t_1QkOhMV_HUkXyAaAyQzXf/view?usp=drive_link" class="glass-btn primary" target="_blank">Download Resume</a>
+                    <a href="#contact" class="glass-btn secondary">Contact Me</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <h2 class="section-heading scroll-reveal">About Me</h2>
+                <div class="glass-card about-content scroll-reveal">
+                    <p>
+                        I am Munganda Sai Kireeti a dedicated <strong>B.Tech CSE student</strong> at Ellenki College of Engineering and Technology, Hyderabad. 
+                        With an expected graduation in <strong>May 2027</strong>,
+                        I have developed a strong foundation in computer science principles.
+                    </p>
+                    <p>
+                        My passion lies in <strong>Full Stack Development</strong> & <strong>Artificial Intelligence</strong>
+                    </p>
+                    <div class="about-highlights">
+                        <div class="glass-badge">Full Stack Development</div>
+                        <div class="glass-badge">AI & Cloud</div>
+                        <div class="glass-badge">Problem Solving with Java</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills">
+            <div class="container">
+                <h2 class="section-heading scroll-reveal">Skills</h2>
+                <div class="skills-grid">
+                    <div class="glass-card skill-category scroll-reveal">
+                        <h3>Frontend</h3>
+                        <div class="skill-tags">
+                            <span class="glass-badge">HTML</span>
+                            <span class="glass-badge">CSS</span>
+                            <span class="glass-badge">JavaScript</span>
+                        </div>
+                    </div>
+                    <div class="glass-card skill-category scroll-reveal">
+                        <h3>Programming Languages</h3>
+                        <div class="skill-tags">
+                            <span class="glass-badge">Java</span>
+                            <span class="glass-badge">Python</span>
+                        </div>
+                    </div>
+                    <div class="glass-card skill-category scroll-reveal">
+                        <h3>Frameworks</h3>
+                        <div class="skill-tags">
+                            <span class="glass-badge">Django</span>
+                            <span class="glass-badge">React JS</span>
+                        </div>
+                    </div>
+                    <div class="glass-card skill-category scroll-reveal">
+                        <h3>Databases</h3>
+                        <div class="skill-tags">
+                            <span class="glass-badge">SQL</span>
+                            <span class="glass-badge">MySQL</span>
+                            <span class="glass-badge">Firebase Firestore</span>
+                        </div>
+                    </div>
+                    <div class="glass-card skill-category scroll-reveal">
+                        <h3>Problem Solving</h3>
+                        <div class="skill-tags">
+                            <span class="glass-badge">DSA (Java)</span>
+                        </div>
+                    </div>
+                    <div class="glass-card skill-category scroll-reveal">
+                        <h3>Soft Skills</h3>
+                        <div class="skill-tags">
+                            <span class="glass-badge">Team Collaboration</span>
+                            <span class="glass-badge">Time Management</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+            <div class="container">
+                <h2 class="section-heading scroll-reveal">Projects</h2>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="glass-card project-card scroll-reveal">
+                        <h3>Trip-planner with AI</h3>
+                        <p>Full-stack travel planning app using React.js and Firebase that generates personalized multi-day itineraries and hotel recommendations using Google Generative AI.</p>
+                        <div class="tech-stack">
+                            <span class="badge">React JS</span>
+                            <span class="badge">Firebase</span>
+                            <span class="badge">Google AI SDK</span>
+                        </div>
+                        <a href="#" class="glass-btn small">View on GitHub</a>
+                    </div>
+                    <!-- Project 2 -->
+                    <div class="glass-card project-card scroll-reveal">
+                        <h3>Hallucination-Free RAG AI Assistant</h3>
+                        <p>RAG-based AI assistant using Chroma DB for vector search, reducing LLM hallucinations with confidence scoring and citations.</p>
+                        <div class="tech-stack">
+                            <span class="badge">Python</span>
+                            <span class="badge">Chroma DB</span>
+                            <span class="badge">AI RAG</span>
+                        </div>
+                        <a href="#" class="glass-btn small">View on GitHub</a>
+                    </div>
+                    <!-- Project 3 -->
+                    <div class="glass-card project-card scroll-reveal">
+                        <h3>E-Commerce Website</h3>
+                        <p>Comprehensive e-commerce web app with Django, persistent cart, role-based access, and integrated order tracking.</p>
+                        <div class="tech-stack">
+                            <span class="badge">Django</span>
+                            <span class="badge">Python</span>
+                            <span class="badge">MySQL</span>
+                        </div>
+                        <a href="#" class="glass-btn small">View on GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience">
+            <div class="container">
+                <h2 class="section-heading scroll-reveal">Experience & Internships</h2>
+                <div class="timeline">
+                    <!-- Internship 1 -->
+                    <div class="glass-card timeline-item scroll-reveal">
+                        <div class="timeline-header">
+                            <h3>Intern, SAP Code Unnati Program</h3>
+                            <span class="timeline-date">06/2024 – Current</span>
+                        </div>
+                        <p class="company">Software Development/AI (Hyderabad, India)</p>
+                        <ul>
+                            <li>Completed foundation course covering Python, Data Analysis, and AI.</li>
+                            <li>Built skills in Python and SAP Conversational AI Chatbot development.</li>
+                        </ul>
+                    </div>
+                    <!-- Internship 2 -->
+                    <div class="glass-card timeline-item scroll-reveal">
+                        <div class="timeline-header">
+                            <h3>Intern – IBM Skill Build</h3>
+                            <span class="timeline-date">09/2025 – 10/2025</span>
+                        </div>
+                        <p class="company">Artificial Intelligence & Cloud Technology (Remote)</p>
+                        <ul>
+                            <li>Developed foundational AI and cloud skills through virtual training and hands-on tasks.</li>
+                            <li>4-week internship under AICTE & Edunet Foundation.</li>
+                        </ul>
+                    </div>
+                    <!-- Internship 3 -->
+                    <div class="glass-card timeline-item scroll-reveal">
+                        <div class="timeline-header">
+                            <h3>Intern – Code Alpha</h3>
+                            <span class="timeline-date">09/2025</span>
+                        </div>
+                        <p class="company">Full Stack Development (Remote)</p>
+                        <ul>
+                            <li>Hands-on experience across front-end and back-end workflows.</li>
+                            <li>Consistent, on-time project delivery under MSME-recognized program.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education">
+            <div class="container">
+                <h2 class="section-heading scroll-reveal">Education</h2>
+                <div class="glass-card education-card scroll-reveal">
+                    <h3>Bachelor of Engineering in Computer Science and Engineering</h3>
+                    <p class="institution">Ellenki College of Engineering and Technology, Hyderabad</p>
+                    <p class="grad-date">Expected Graduation: May 2027</p>
+                    <div class="glass-badge">CGPA: 8.33 | Top 10%</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certificates Section -->
+        <section id="certificates" class="certificates">
+            <div class="container">
+                <h2 class="section-heading scroll-reveal">Certificates</h2>
+                <div class="certificates-grid">
+                    <div class="glass-card cert-item scroll-reveal">
+                        <h4>AWS Solutions Architecture</h4>
+                        <p>Virtual Job Simulation (Forage) - Oct 2025</p>
+                    </div>
+                    <div class="glass-card cert-item scroll-reveal">
+                        <h4>GenAI Powered Data Analytics</h4>
+                        <p>Tata Group (Forage) - Oct 2025</p>
+                    </div>
+                    <div class="glass-card cert-item scroll-reveal">
+                        <h4>HTML, CSS, JavaScript</h4>
+                        <p>Infosys Springboard - 2025</p>
+                    </div>
+                    <div class="glass-card cert-item scroll-reveal">
+                        <h4>Academic Excellence</h4>
+                        <p>ECET - 2024–2025</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-heading scroll-reveal">Contact Me</h2>
+                <div class="contact-grid">
+                    <div class="glass-card contact-info scroll-reveal">
+                        <h3>Get In Touch</h3>
+                        <p><strong>Name:</strong> Munganda Sai Kireeti</p>
+                        <p><strong>Phone:</strong> +91-9505567572</p>
+                        <p><strong>Email:</strong> saikireeti26@gmail.com</p>
+                        <p><strong>Location:</strong> Hyderabad, India</p>
+                        <div class="contact-socials">
+                            <a href="mailto:saikireeti26@gmail.com" class="glass-btn small" id="email-link">Send Email</a>
+                            <a href="https://www.linkedin.com/in/sai-kireeti-099b8237b/" class="glass-btn small" target="_blank">LinkedIn</a>
+                            <a href="https://github.com/saikireeti26-ui" class="glass-btn small">GitHub</a>
+                        </div>
+                    </div>
+                    <div class="glass-card contact-form-container scroll-reveal">
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <input type="text" id="name" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" placeholder="Your Email" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                            </div>
+                            <button type="submit" class="glass-btn primary">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="glass-footer">
+        <p>&copy; 2026 Munganda Sai Kireeti. All rights reserved.</p>
+    </footer>
+
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
